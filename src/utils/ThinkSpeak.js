@@ -1,0 +1,1 @@
+export const THINGSPEAK_URL = "https://api.thingspeak.com/channels/3244350/feeds.json?api_key=IR8UA25NQDAZR3E2&results";
